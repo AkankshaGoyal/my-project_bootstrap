@@ -1,20 +1,20 @@
-import AppName from "./Component/Appname"
-import AddTodo from "./Component/AddTodo"
+import AppName from "./Component/Appname";
+import AddTodo from "./Component/AddTodo";
+import TodoItem from "./Component/TodoItem";
+import TodoItem2 from "./Component/TodoItem2";
+import "./App.css";
+
 function App() {
-  return <center class='todo-container'>
-  <AppName />
- <AddTodo/>
- 
-   <div class="row">
-    <div class="col-4">Buy milk here</div>
-     <div class="col-4">4/10/2026</div>
- <div class="col-2"><button type="button" class="btn btn-danger">Danger</button></div>
-  </div>
- <div class="row">
-    <div class="col-4">Buy milk here</div>
-     <div class="col-4">4/10/2026</div>
- <div class="col-2"><button type="button" class="btn btn-danger">Danger</button></div>
-  </div>
-  </center>
+  return (
+    <center className="todo-container text-center">
+      <AppName />
+      <AddTodo />
+      <div className='items-container'>
+      <TodoItem />
+     <TodoItem2 />
+     </div>
+    </center>
+  );
 }
-export default App
+
+export default App;
