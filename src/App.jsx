@@ -6,15 +6,16 @@ import "./App.css";
 
 function App() {
   return (
-    <center className="todo-container text-center">
-      <AppName />
-      <AddTodo />
-      <div className='items-container'>
-      <TodoItem />
-     <TodoItem2 />
-     </div>
-    </center>
+    <div className="bg-warning min-vh-100 w-100">
+      <center className="todo-container text-center">
+        <AppName />
+        <AddTodo />
+        <div className="items-container">
+          <TodoItem />
+          <TodoItem2 />
+        </div>
+      </center>
+    </div>
   );
 }
-
 export default App;
