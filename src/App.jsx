@@ -6,7 +6,7 @@ import "./App.css";
 
 function App() {
   return (
-    <div className="bg-warning min-vh-100 w-100">
+    <div className="bg-danger-subtle min-vh-100 w-100">
       <center className="todo-container text-center">
         <AppName />
         <AddTodo />
