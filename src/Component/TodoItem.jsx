@@ -1,22 +1,18 @@
-function TodoItem() {
+import styles from "./TodoItems.module.css";
+import TodoItem2 from "./TodoItem2"; // 👈 Imported as TodoItem2
 
-  let todoName = 'Buy Milk';
-  let todoDate = '4/10/2026';
+const TodoItems = ({ todoItems }) => {
   return (
-    <div class="container">
-      <div className="row kg-row">
-        <div className="col-4">{todoName}</div>
-        <div className="col-4">{todoDate}</div>
-        <div className="col-2">
-          <button type="button" className="btn btn-danger kg-button">
-            Delete
-          </button>
-        </div>
-      </div>
-
-      
+    <div className={styles.itemContainer}>
+      {todoItems.map((item) => (
+        <TodoItem2                   // 👈 Change TodoItemSingle to TodoItem2 here!
+          key={item.name} 
+          todoDate={item.dueDate} 
+          todoName={item.name} 
+        />
+      ))}
     </div>
   );
-}
+};
 
-export default TodoItem;
+export default TodoItems;

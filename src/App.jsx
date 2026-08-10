@@ -1,21 +1,30 @@
 import AppName from "./Component/Appname";
 import AddTodo from "./Component/AddTodo";
-import TodoItem from "./Component/TodoItem";
-import TodoItem2 from "./Component/TodoItem2";
+import TodoItems from "./Component/TodoItem"; // 👈 Makes sure this imports TodoItem.jsx
 import "./App.css";
 
 function App() {
+  const todoItem = [
+    {
+      name: "Buy Milk",
+      dueDate: "4/10/23",
+    },
+    {
+      name: "Go to College",
+      dueDate: "4/10/23",
+    },
+  ];
+
   return (
     <div className="bg-danger-subtle min-vh-100 w-100">
       <center className="todo-container text-center">
         <AppName />
         <AddTodo />
-        <div className="items-container">
-          <TodoItem />
-          <TodoItem2 />
-        </div>
+        {/* 👈 Passing the array here */}
+        <TodoItems todoItems={todoItem} />
       </center>
     </div>
   );
 }
+
 export default App;
